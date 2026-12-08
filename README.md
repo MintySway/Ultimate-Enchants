@@ -29,7 +29,8 @@ Every enchantment is designed to provide useful benefits without ruining the van
 Custom Enchants aims to keep gameplay balanced while offering new ways to improve your equipment and survival experience.
 
 ## Available Versions
-
+- NeoForge Mod
+- Forge Mod (Discontinued)
 - Fabric Mod
 - Plugin Version (available on my page)
 
