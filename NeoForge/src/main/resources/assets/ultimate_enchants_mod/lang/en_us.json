@@ -1,0 +1,22 @@
+{
+  "enchantment.ultimate_enchants_mod.excavator": "Excavator",
+  "enchantment.ultimate_enchants_mod.excavator.desc": "Mines blocks in a 3x3 pattern.",
+  "enchantment.ultimate_enchants_mod.soulbound": "Soulbound",
+  "enchantment.ultimate_enchants_mod.soulbound.desc": "Protects from being dropped on death.",
+  "enchantment.ultimate_enchants_mod.wisdom": "Wisdom",
+  "enchantment.ultimate_enchants_mod.wisdom.desc": "Mobs drop x%s more XP.",
+  "enchantment.ultimate_enchants_mod.scavenger": "Scavenger",
+  "enchantment.ultimate_enchants_mod.scavenger.desc": "Moves all entity's loot directly to your inventory.",
+  "enchantment.ultimate_enchants_mod.restore": "Restore",
+  "enchantment.ultimate_enchants_mod.restore.desc": "%s%% chance to save item from breaking back to %s%%",
+  "enchantment.ultimate_enchants_mod.speed": "Speed",
+  "enchantment.ultimate_enchants_mod.speed.desc": "Grants permanent Speed %s effect.",
+  "enchantment.ultimate_enchants_mod.water_breathing": "Water Breathing",
+  "enchantment.ultimate_enchants_mod.water_breathing.desc": "Grants permanent Water Breathing I effect.",
+  "enchantment.ultimate_enchants_mod.lightweight": "Lightweight",
+  "enchantment.ultimate_enchants_mod.lightweight.desc": "You can safely jump on turtle eggs, farmlands and big dripleaf.",
+  "enchantment.ultimate_enchants_mod.haste": "Haste",
+  "enchantment.ultimate_enchants_mod.haste.desc": "Grants Haste %s effect when mining blocks.",
+  "enchantment.ultimate_enchants_mod.replanter": "Replanter",
+  "enchantment.ultimate_enchants_mod.replanter.desc": "Automatically replant crops on right click and when harvest."
+}

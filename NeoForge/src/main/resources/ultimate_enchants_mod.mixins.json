@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fi.MintySway.ultimate_enchants_mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AnvilMenuMixin",
+    "BigDripleafBlockMixin",
+    "ServerPlayerMixin",
+    "EnchantmentMenuMixin",
+    "LootTableMixin",
+    "ReloadableRegistriesHolderMixin",
+    "EntityMixin",
+    "InventoryMixin",
+    "ItemStackMixin",
+    "LivingEntityMixin",
+    "TurtleEggBlockMixin"
+  ],
+  "client": [],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+
