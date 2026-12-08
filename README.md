@@ -1,7 +1,7 @@
 # Ultimate-Enchants
 A Simple Custom Enchants Mod/Plugin for Forge, Fabric, NeoForge and Paper
 # Custom Enchants
-
+FOR PAPER PROTOCOLLIB IS A DEPEDENCY!!! you can find the new versions of it on spigot!!!
 **Expand Your Minecraft Experience**
 
 Take your survival server to the next level with 10 handcrafted enchantments designed to improve mining, combat, and everyday gameplay.
