@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimate_enchants_mod",
+  "version": "${version}",
+  "name": "Ultimate Enchants",
+  "description": "Custom enchantments: Excavator, Soulbound, Wisdom, Scavenger, Restore, Speed, Water Breathing, Lightweight, Haste and Replanter.",
+  "authors": [
+    "MintySway"
+  ],
+  "contact": {
+    "homepage": "https://github.com/MintySway"
+  },
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "fi.MintySway.ultimate_enchants_fabric.client.Ultimate_enchants_fabricDataGenerator"
+    ],
+    "client": [
+      "fi.MintySway.ultimate_enchants_fabric.client.Ultimate_enchants_fabricClient"
+    ],
+    "main": [
+      "fi.MintySway.ultimate_enchants_fabric.Ultimate_enchants_fabric"
+    ]
+  },
+  "mixins": [
+    "ultimate_enchants_fabric.mixins.json",
+    {
+      "config": "ultimate_enchants_fabric.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=25"
+  }
+}

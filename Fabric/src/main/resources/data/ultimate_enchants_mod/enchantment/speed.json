@@ -1,0 +1,22 @@
+{
+  "description": {
+    "translate": "enchantment.ultimate_enchants_mod.speed"
+  },
+  "supported_items": "#ultimate_enchants_mod:enchantable/speed",
+  "primary_items": "#ultimate_enchants_mod:enchantable/speed",
+  "weight": 1,
+  "max_level": 2,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 1
+  },
+  "max_cost": {
+    "base": 50,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 1,
+  "slots": [
+    "any"
+  ],
+  "effects": {}
+}
