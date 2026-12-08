@@ -1,0 +1,14 @@
+name: UltimateEnchants
+version: '${version}'
+main: fi.MintySway.ultimateEnchants.UltimateEnchants
+api-version: '26.3'
+depend:
+  - ProtocolLib
+commands:
+  ue:
+    description: Manage Ultimate Enchants
+    usage: /ue <list|enchant|book|reload>
+permissions:
+  ultimateenchants.admin:
+    description: Manage custom enchantments
+    default: op

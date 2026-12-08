@@ -1,0 +1,11 @@
+name: UltimateEnchants
+version: '${version}'
+main: fi.MintySway.ultimateEnchants.UltimateEnchants
+bootstrapper: fi.MintySway.ultimateEnchants.EnchantBootstrap
+api-version: '26.3'
+dependencies:
+  server:
+    ProtocolLib:
+      load: BEFORE
+      required: true
+      join-classpath: true

@@ -1,0 +1,51 @@
+enchants:
+  # Base percentage chance to add this enchant on each enchanting-table use.
+  excavator:
+    enabled: true
+    chance: 2.0
+  soulbound:
+    enabled: true
+    chance: 1.0
+  wisdom:
+    enabled: true
+    chance: 3.0
+  scavenger:
+    enabled: true
+    chance: 2.0
+  restore:
+    enabled: true
+    chance: 2.0
+  speed:
+    enabled: true
+    chance: 2.0
+  water_breathing:
+    enabled: true
+    chance: 2.0
+  lightweight:
+    enabled: true
+    chance: 2.0
+  haste:
+    enabled: true
+    chance: 2.0
+  replanter:
+    enabled: true
+    chance: 2.0
+
+# Disables Excavator's extra mining when the player is crouching.
+excavator:
+  disable-on-sneak: true
+
+# If enabled, Scavenger leaves player drops on the ground instead of collecting them.
+scavenger:
+  ignore-players: false
+
+enchanting-table:
+  enabled: true
+  # Multiplier applied to every enabled enchant's chance below.
+  chance-multiplier: 1.0
+  # The second and third offers receive this much additional chance per offer tier.
+  # For example, 0.25 gives multipliers of 1.0x, 1.25x, and 1.5x.
+  luck-per-level: 0.25
+
+# Chance, in percent, for a custom enchanted book to appear in a vanilla structure chest.
+loot-chance: 0.5
